@@ -1,0 +1,23 @@
+{
+  "name": "kids-game-ui",
+  "version": "1.0.0",
+  "description": "Design kids' game and learning app screens in a polished 3D bubble style: 177 original 3D sprites, a CSS and Flutter kit, a Blender studio for new objects and an automatic child-friendliness check.",
+  "author": {
+    "name": "HeyHappy Studio",
+    "url": "https://www.heyhappystudio.com"
+  },
+  "homepage": "https://github.com/Happyazondekon/kids-game-ui",
+  "repository": "https://github.com/Happyazondekon/kids-game-ui",
+  "license": "MIT",
+  "keywords": [
+    "game-ui",
+    "kids",
+    "edtech",
+    "flutter",
+    "css",
+    "blender",
+    "3d-icons",
+    "agent-skills",
+    "claude-code"
+  ]
+}

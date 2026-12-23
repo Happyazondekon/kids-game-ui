@@ -1,0 +1,15 @@
+{
+  "name": "heyhappy",
+  "owner": {
+    "name": "HeyHappy Studio",
+    "url": "https://www.heyhappystudio.com"
+  },
+  "description": "Agent skills by HeyHappy Studio.",
+  "plugins": [
+    {
+      "name": "kids-game-ui",
+      "source": "./",
+      "description": "Design kids' game and learning app screens in a polished 3D bubble style: 177 original 3D sprites, a CSS and Flutter kit, a Blender studio for new objects and an automatic child-friendliness check."
+    }
+  ]
+}

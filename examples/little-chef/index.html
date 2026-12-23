@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Little Chef</title>
+<link rel="stylesheet" href="css/bubble.css"><style>
+body{margin:0;background:#ffe9c9}h1,h2,p{margin:0}
+.screen{position:relative;max-width:480px;min-height:100vh;margin:auto;display:flex;flex-direction:column;overflow:clip;
+  --check:rgba(255,190,120,.20);background:linear-gradient(90deg,var(--check) 50%,transparent 50%) 0 0/56px 56px,linear-gradient(var(--check) 50%,transparent 50%) 0 0/56px 56px,#fff3df}
+.hero{position:relative;height:clamp(330px,46vh,420px);background:url(assets/scene_market.webp) 50% 100%/auto 108% no-repeat}
+.hud{position:absolute;inset:16px 16px auto;display:flex;justify-content:space-between;z-index:2}
+.hero h1{position:absolute;inset:54px 0 auto;text-align:center;font-size:46px;line-height:1;z-index:2}
+.stage{position:absolute;left:50%;bottom:10%;height:clamp(200px,63%,262px);aspect-ratio:658/676;transform:translateX(-46%)}
+.stage::before{content:"";position:absolute;left:8%;right:18%;bottom:-4%;height:11%;border-radius:50%;background:rgba(84,44,12,.6);filter:blur(6px)}
+.chef{position:relative;display:block;height:100%;width:auto;transform-origin:44% 100%;animation:bob 2.8s ease-in-out infinite}
+@keyframes bob{50%{transform:scale(1.02,.975)}}
+.prop{position:absolute;height:auto;z-index:1}
+.main{position:relative;z-index:3;padding:0 16px 16px;margin-top:-20px;display:grid;gap:16px}
+.today{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;align-items:center}
+.today>img{width:104px;height:auto}.today h2{font-size:26px;font-weight:800;line-height:1.05}.today p{font-size:16px;font-weight:600;color:var(--ink-soft)}
+.today .b-btn{grid-column:1/-1;font-size:26px}
+.today .b-btn img{width:38px;height:auto}
+.more{font-size:20px;font-weight:800;margin:0 4px -8px}@media(max-height:800px){.more{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.hero h1{font-size:42px;top:52px!important}.stage{height:60%}.dish .pic{height:58px!important}}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.dish{flex-direction:column;gap:4px;padding:10px 6px 8px;font-size:16px;min-width:0}
+.dish .pic{height:clamp(62px,10vh,92px);max-width:92%;width:auto;object-fit:contain}.dish span{white-space:nowrap}
+.b-nav{margin-top:auto}.b-nav a img{object-fit:contain}
+</style></head><body class="b-app"><main class="screen">
+<div class="hero">
+  <header class="hud"><span class="b-pill b-white" aria-label="36 stars"><img src="assets/star.webp" alt="">36</span><span class="b-pill b-white" aria-label="240 coins"><img src="assets/coin.webp" alt="">240</span></header>
+  <h1 class="b-title">Little Chef</h1>
+  <div class="stage"><img class="chef" src="assets/little_chef.webp" alt="Pip, a smiling cooking pot in a chef hat"></div>
+  <img class="prop" src="assets/carrot.webp" alt="" style="width:26px;left:21%;bottom:8%;transform:rotate(-14deg)">
+  <img class="prop" src="assets/tomato.webp" alt="" style="width:46px;right:19%;bottom:7%">
+</div>
+<section class="main">
+  <div class="b-card today"><img src="assets/tomato_soup.webp" alt=""><div><p>Today’s dish</p><h2>Tomato soup</h2></div>
+    <button class="b-btn b-accent b-lg b-block"><img src="assets/chef_hat.webp" alt="">Cook</button></div>
+  <h2 class="more">More dishes</h2>
+  <div class="dishes">
+    <button class="b-btn b-white dish"><img class="pic" src="assets/pizza.webp" alt=""><span>Pizza</span></button>
+    <button class="b-btn b-white dish"><img class="pic" src="assets/cupcake.webp" alt=""><span>Cupcake</span></button>
+    <button class="b-btn dish" disabled aria-label="Next dish, locked until 40 stars"><img class="pic" src="assets/lock.webp" alt=""><span>40 stars</span></button>
+  </div>
+</section>
+<nav class="b-nav" aria-label="Main"><a href="#" aria-current="page"><img src="assets/chef_hat.webp" alt="">Kitchen</a><a href="#"><img src="assets/nav_lessons.webp" alt="">Recipes</a><a href="#"><img src="assets/basket.webp" alt="">Pantry</a><a href="#"><img src="assets/trophy.webp" alt="">Badges</a><a href="#"><img src="assets/nav_profile.webp" alt="">Me</a></nav>
+</main><!-- 3D assets: HeyHappy Studio, CC BY 4.0 --></body></html>

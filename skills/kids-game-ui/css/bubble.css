@@ -1,0 +1,60 @@
+/* Bubble kit · HeyHappy Studio · MIT
+   Physical, chunky controls for kids' games. No images: every surface is CSS, sharp at any size.
+   <button class="b-btn b-accent b-lg">Play</button>   <div class="b-card b-tint-blue">…</div> */
+@font-face{font-family:"Baloo 2";src:url("../assets/fonts/Baloo2-Variable.ttf") format("truetype");font-weight:400 800;font-display:swap}
+:root{
+  --ink:#1f3557; --ink-soft:#4a6180; --sky-top:#6cc6ff; --sky-bottom:#dff3ff;
+  --r-sm:12px; --r-md:15px; --r-lg:18px; --r-xl:24px; --socle:5px;
+}
+.b-app{font-family:"Baloo 2",system-ui,sans-serif;color:var(--ink);line-height:1.2;-webkit-font-smoothing:antialiased}
+.b-app *,.b-app *::before,.b-app *::after{box-sizing:border-box}
+/* tones: top, bottom, edge, socle, light, text */
+.b-primary{--t:#1d74cf;--b:#0f62bd;--e:#0d5cb0;--s:#0a4c94;--l:#8fd0ff;--c:#fff}
+.b-accent{--t:#ffb63e;--b:#fb8a14;--e:#d8690f;--s:#c25a0c;--l:#ffd98a;--c:#4a2200}
+.b-success{--t:#55d46d;--b:#2bb351;--e:#1d8c3f;--s:#187a37;--l:#a2f0b0;--c:#04300f}
+.b-danger{--t:#d63b3c;--b:#bd272c;--e:#a82129;--s:#8f1a21;--l:#ffb0ab;--c:#fff}
+.b-gold{--t:#ffd35a;--b:#f7b02c;--e:#d08a12;--s:#bd7a0c;--l:#ffeba6;--c:#4a3000}
+.b-purple{--t:#8549de;--b:#6b36cb;--e:#5a2cb4;--s:#4c229e;--l:#d9beff;--c:#fff}
+.b-white{--t:#fff;--b:#eaf4fc;--e:#c3d8eb;--s:#afc8df;--l:#fff;--c:var(--ink)}
+.b-disabled,.b-btn[disabled],.b-btn[aria-disabled=true]{--t:#dde4ec;--b:#c6d0db;--e:#aab6c4;--s:#9ca9b8;--l:#eef2f6;--c:#4d5a69;cursor:not-allowed}
+/* buttons, round buttons, status pills */
+.b-btn,.b-round,.b-pill{
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1.2px solid var(--e);
+  background:linear-gradient(var(--t),var(--b));color:var(--c);font:700 18px/1.1 "Baloo 2",system-ui,sans-serif;text-align:center;text-decoration:none;
+  box-shadow:inset 0 1.4px 0 color-mix(in srgb,var(--l) 90%,transparent),0 var(--socle) 0 var(--s),0 calc(var(--socle) + 5px) 12px rgba(20,40,80,.18);
+}
+.b-btn{min-height:54px;padding:8px 22px;border-radius:var(--r-md);margin-bottom:var(--socle);cursor:pointer;transition:transform 90ms ease-out,box-shadow 90ms ease-out;-webkit-tap-highlight-color:transparent;user-select:none}
+.b-btn.b-sm{min-height:48px;padding:6px 16px;font-size:16px;border-radius:var(--r-sm)}
+.b-btn.b-lg{min-height:64px;padding:10px 28px;font-size:23px;font-weight:800;border-radius:var(--r-lg)}
+.b-btn.b-block{display:flex;width:100%}
+.b-btn.b-tile{flex-direction:column;gap:4px;padding:10px 8px;min-height:120px;font-size:16px}
+.b-btn.b-tile img{width:76px;height:76px;object-fit:contain}
+.b-round{width:64px;height:64px;border-radius:50%;font-weight:800;font-size:24px;margin-bottom:var(--socle);padding:0;cursor:pointer;transition:transform 90ms ease-out,box-shadow 90ms ease-out}
+.b-round.b-sm{width:48px;height:48px;font-size:18px}
+.b-btn:not(.b-white):not(:disabled):not(.b-sm)::before,.b-round:not(.b-white)::before{content:"";position:absolute;left:10px;top:9px;width:12px;height:6px;border-radius:50%;background:rgba(255,255,255,.62);transform:rotate(-28deg);pointer-events:none}
+.b-round::before{left:18%!important;top:16%!important}
+.b-btn:active:not(:disabled):not([aria-disabled=true]),.b-round:active{transform:translateY(calc(var(--socle) - 1px));box-shadow:inset 0 1.4px 0 color-mix(in srgb,var(--l) 90%,transparent),0 1px 0 var(--s),0 2px 4px rgba(20,40,80,.18)}
+.b-btn:focus-visible,.b-round:focus-visible{outline:4px solid #0b3f86;outline-offset:3px}
+.b-pill{--socle:3px;min-height:34px;padding:2px 12px 2px 6px;border-radius:12px;font-size:16px;font-weight:800;gap:5px;margin-bottom:3px}
+.b-pill img{width:26px;height:26px}
+/* cards */
+.b-card{--ct:#f8fcff;--cb:#ebf5fd;--cr:#fff;--cs:#bedaf2;border:2.6px solid var(--cr);border-radius:var(--r-lg);background:linear-gradient(var(--ct),var(--cb));box-shadow:0 4px 0 var(--cs),0 10px 22px rgba(20,40,80,.10);padding:16px;margin-bottom:4px}
+.b-tint-blue{--ct:#e4f2ff;--cb:#d3e9fe;--cr:#f7fbff;--cs:#a5cdf2}
+.b-tint-purple{--ct:#f3edff;--cb:#e8ddff;--cr:#fcfaff;--cs:#cbb6f2}
+.b-tint-green{--ct:#e8faee;--cb:#d6f4e0;--cr:#f9fffb;--cs:#a6ddb9}
+.b-tint-orange{--ct:#fff3e4;--cb:#ffe7cc;--cr:#fffcf8;--cs:#f2c795}
+.b-tint-yellow{--ct:#fff9e0;--cb:#fff1c2;--cr:#fffef8;--cs:#edd387}
+.b-solid-blue{--ct:#2378d6;--cb:#125fb8;--cr:#58b4f8;--cs:#0e4d96;color:#fff}
+.b-solid-purple{--ct:#8a56e4;--cb:#6b38c9;--cr:#cdaeff;--cs:#4c229e;color:#fff}
+/* progress: a carved groove, a glossy fill. <div class="b-progress b-success" style="--p:60%" role="progressbar" …><i></i></div> */
+.b-progress{height:18px;border-radius:9px;background:linear-gradient(#bacfe3,#d2e2f1 35%,#dce9f5);overflow:hidden}
+.b-progress>i{display:block;position:relative;height:100%;width:max(18px,var(--p,0%));border-radius:9px;border:1px solid var(--e);background:linear-gradient(var(--t),var(--b))}
+.b-progress>i::after{content:"";position:absolute;left:5px;right:5px;top:2px;height:4px;border-radius:4px;background:var(--l);opacity:.9}
+/* bottom navigation: icon + label, active tab gets a coloured pill */
+.b-nav{position:sticky;bottom:0;z-index:5;display:flex;justify-content:space-around;gap:2px;padding:8px 8px 12px;background:linear-gradient(#fff,#ebf5fd);border-radius:var(--r-xl) var(--r-xl) 0 0;box-shadow:0 -8px 22px rgba(20,40,80,.12)}
+.b-nav a{flex:1;min-width:48px;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:14px;color:var(--ink-soft);text-decoration:none;font:700 12px/1.1 "Baloo 2",sans-serif}
+.b-nav a img{width:34px;height:34px}
+.b-nav a[aria-current=page]{background:linear-gradient(#1d74cf,#0f62bd);color:#fff;box-shadow:0 3px 0 #0a4c94}
+/* display title: thick, readable, outlined */
+.b-title{font-weight:800;letter-spacing:.2px;color:#fff;paint-order:stroke fill;-webkit-text-stroke:7px #0d4a94;text-shadow:0 5px 0 #0a3a78}
+@media (prefers-reduced-motion:reduce){.b-app *{animation:none!important;transition:none!important}}

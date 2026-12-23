@@ -1,0 +1,3040 @@
+{
+ "name": "HeyHappy kids game UI library",
+ "license": "CC-BY-4.0",
+ "count": 177,
+ "assets": [
+  {
+   "id": "owl",
+   "category": "characters",
+   "file": "characters/owl.webp",
+   "size": [
+    640,
+    640
+   ],
+   "tags": [
+    "animal",
+    "bird",
+    "forest",
+    "hero",
+    "mascot",
+    "night",
+    "owl",
+    "reading"
+   ]
+  },
+  {
+   "id": "owl_on_stump",
+   "category": "characters",
+   "file": "characters/owl_on_stump.webp",
+   "size": [
+    640,
+    640
+   ],
+   "tags": [
+    "animal",
+    "bird",
+    "forest",
+    "hero",
+    "mascot",
+    "night",
+    "on",
+    "owl",
+    "reading",
+    "stump"
+   ]
+  },
+  {
+   "id": "little_chef",
+   "category": "characters",
+   "file": "characters/little_chef.webp",
+   "size": [
+    640,
+    640
+   ],
+   "tags": [
+    "bake",
+    "chef",
+    "cook",
+    "cooking",
+    "eat",
+    "food",
+    "hero",
+    "kitchen",
+    "little",
+    "mascot",
+    "meal",
+    "pot",
+    "restaurant"
+   ]
+  },
+  {
+   "id": "gem",
+   "category": "icons",
+   "file": "icons/gem.webp",
+   "size": [
+    131,
+    131
+   ],
+   "tags": [
+    "currency",
+    "diamond",
+    "gem",
+    "premium"
+   ]
+  },
+  {
+   "id": "coin",
+   "category": "icons",
+   "file": "icons/coin.webp",
+   "size": [
+    153,
+    153
+   ],
+   "tags": [
+    "coin",
+    "currency",
+    "gold",
+    "money"
+   ]
+  },
+  {
+   "id": "heart",
+   "category": "icons",
+   "file": "icons/heart.webp",
+   "size": [
+    180,
+    180
+   ],
+   "tags": [
+    "health",
+    "heart",
+    "life",
+    "lives"
+   ]
+  },
+  {
+   "id": "star",
+   "category": "icons",
+   "file": "icons/star.webp",
+   "size": [
+    182,
+    182
+   ],
+   "tags": [
+    "complete",
+    "finish",
+    "level",
+    "points",
+    "rating",
+    "score",
+    "star",
+    "xp"
+   ]
+  },
+  {
+   "id": "flame",
+   "category": "icons",
+   "file": "icons/flame.webp",
+   "size": [
+    176,
+    176
+   ],
+   "tags": [
+    "daily",
+    "fire",
+    "flame",
+    "streak"
+   ]
+  },
+  {
+   "id": "trophy",
+   "category": "icons",
+   "file": "icons/trophy.webp",
+   "size": [
+    184,
+    184
+   ],
+   "tags": [
+    "achievement",
+    "award",
+    "complete",
+    "finish",
+    "success",
+    "trophy",
+    "victory",
+    "win"
+   ]
+  },
+  {
+   "id": "lock",
+   "category": "icons",
+   "file": "icons/lock.webp",
+   "size": [
+    178,
+    178
+   ],
+   "tags": [
+    "level",
+    "lock",
+    "locked",
+    "parental"
+   ]
+  },
+  {
+   "id": "bulb",
+   "category": "icons",
+   "file": "icons/bulb.webp",
+   "size": [
+    166,
+    166
+   ],
+   "tags": [
+    "bulb",
+    "help",
+    "hint",
+    "idea"
+   ]
+  },
+  {
+   "id": "stopwatch",
+   "category": "icons",
+   "file": "icons/stopwatch.webp",
+   "size": [
+    181,
+    181
+   ],
+   "tags": [
+    "challenge",
+    "speed",
+    "stopwatch",
+    "time",
+    "timer"
+   ]
+  },
+  {
+   "id": "chest",
+   "category": "icons",
+   "file": "icons/chest.webp",
+   "size": [
+    174,
+    174
+   ],
+   "tags": [
+    "chest",
+    "closed",
+    "complete",
+    "finish",
+    "loot",
+    "pirate",
+    "reward",
+    "success",
+    "treasure",
+    "victory"
+   ]
+  },
+  {
+   "id": "chest_open",
+   "category": "icons",
+   "file": "icons/chest_open.webp",
+   "size": [
+    179,
+    179
+   ],
+   "tags": [
+    "chest",
+    "complete",
+    "finish",
+    "loot",
+    "open",
+    "pirate",
+    "reward",
+    "success",
+    "treasure",
+    "victory"
+   ]
+  },
+  {
+   "id": "gems_s",
+   "category": "icons",
+   "file": "icons/gems_s.webp",
+   "size": [
+    209,
+    209
+   ],
+   "tags": [
+    "diamond",
+    "gems",
+    "pack",
+    "s",
+    "shop",
+    "small"
+   ]
+  },
+  {
+   "id": "gems_m",
+   "category": "icons",
+   "file": "icons/gems_m.webp",
+   "size": [
+    272,
+    272
+   ],
+   "tags": [
+    "diamond",
+    "gems",
+    "m",
+    "medium",
+    "pack",
+    "shop"
+   ]
+  },
+  {
+   "id": "gems_l",
+   "category": "icons",
+   "file": "icons/gems_l.webp",
+   "size": [
+    312,
+    312
+   ],
+   "tags": [
+    "diamond",
+    "gems",
+    "l",
+    "large",
+    "pack",
+    "shop"
+   ]
+  },
+  {
+   "id": "gems_chest",
+   "category": "icons",
+   "file": "icons/gems_chest.webp",
+   "size": [
+    314,
+    314
+   ],
+   "tags": [
+    "best",
+    "chest",
+    "diamond",
+    "gems",
+    "pack",
+    "pirate",
+    "shop",
+    "treasure"
+   ]
+  },
+  {
+   "id": "gift",
+   "category": "icons",
+   "file": "icons/gift.webp",
+   "size": [
+    169,
+    169
+   ],
+   "tags": [
+    "bonus",
+    "complete",
+    "finish",
+    "gift",
+    "present",
+    "reward",
+    "success",
+    "victory"
+   ]
+  },
+  {
+   "id": "gift_blue",
+   "category": "icons",
+   "file": "icons/gift_blue.webp",
+   "size": [
+    279,
+    279
+   ],
+   "tags": [
+    "blue",
+    "complete",
+    "daily",
+    "finish",
+    "gift",
+    "pedestal",
+    "present",
+    "reward",
+    "success",
+    "victory"
+   ]
+  },
+  {
+   "id": "gift_purple",
+   "category": "icons",
+   "file": "icons/gift_purple.webp",
+   "size": [
+    279,
+    279
+   ],
+   "tags": [
+    "complete",
+    "daily",
+    "finish",
+    "gift",
+    "pedestal",
+    "present",
+    "purple",
+    "reward",
+    "success",
+    "victory"
+   ]
+  },
+  {
+   "id": "gift_red",
+   "category": "icons",
+   "file": "icons/gift_red.webp",
+   "size": [
+    279,
+    279
+   ],
+   "tags": [
+    "complete",
+    "daily",
+    "finish",
+    "gift",
+    "pedestal",
+    "present",
+    "red",
+    "reward",
+    "success",
+    "victory"
+   ]
+  },
+  {
+   "id": "rank_bronze",
+   "category": "icons",
+   "file": "icons/rank_bronze.webp",
+   "size": [
+    335,
+    335
+   ],
+   "tags": [
+    "bronze",
+    "league",
+    "medal",
+    "rank",
+    "third"
+   ]
+  },
+  {
+   "id": "rank_silver",
+   "category": "icons",
+   "file": "icons/rank_silver.webp",
+   "size": [
+    335,
+    335
+   ],
+   "tags": [
+    "league",
+    "medal",
+    "rank",
+    "second",
+    "silver"
+   ]
+  },
+  {
+   "id": "rank_gold",
+   "category": "icons",
+   "file": "icons/rank_gold.webp",
+   "size": [
+    335,
+    335
+   ],
+   "tags": [
+    "first",
+    "gold",
+    "league",
+    "medal",
+    "rank"
+   ]
+  },
+  {
+   "id": "rank_platinum",
+   "category": "icons",
+   "file": "icons/rank_platinum.webp",
+   "size": [
+    335,
+    335
+   ],
+   "tags": [
+    "league",
+    "medal",
+    "platinum",
+    "rank"
+   ]
+  },
+  {
+   "id": "rank_diamond",
+   "category": "icons",
+   "file": "icons/rank_diamond.webp",
+   "size": [
+    335,
+    335
+   ],
+   "tags": [
+    "diamond",
+    "league",
+    "medal",
+    "rank"
+   ]
+  },
+  {
+   "id": "nav_home",
+   "category": "icons",
+   "file": "icons/nav_home.webp",
+   "size": [
+    178,
+    178
+   ],
+   "tags": [
+    "home",
+    "house",
+    "nav",
+    "navigation",
+    "tab"
+   ]
+  },
+  {
+   "id": "nav_lessons",
+   "category": "icons",
+   "file": "icons/nav_lessons.webp",
+   "size": [
+    184,
+    184
+   ],
+   "tags": [
+    "book",
+    "learn",
+    "lessons",
+    "nav",
+    "navigation",
+    "read",
+    "reading",
+    "story",
+    "tab"
+   ]
+  },
+  {
+   "id": "nav_challenge",
+   "category": "icons",
+   "file": "icons/nav_challenge.webp",
+   "size": [
+    162,
+    162
+   ],
+   "tags": [
+    "battle",
+    "challenge",
+    "nav",
+    "navigation",
+    "quest",
+    "sword",
+    "tab"
+   ]
+  },
+  {
+   "id": "nav_leaderboard",
+   "category": "icons",
+   "file": "icons/nav_leaderboard.webp",
+   "size": [
+    184,
+    184
+   ],
+   "tags": [
+    "leaderboard",
+    "nav",
+    "navigation",
+    "podium",
+    "ranking",
+    "tab"
+   ]
+  },
+  {
+   "id": "nav_profile",
+   "category": "icons",
+   "file": "icons/nav_profile.webp",
+   "size": [
+    162,
+    162
+   ],
+   "tags": [
+    "account",
+    "avatar",
+    "nav",
+    "navigation",
+    "profile",
+    "tab",
+    "user"
+   ]
+  },
+  {
+   "id": "op_plus",
+   "category": "icons",
+   "file": "icons/op_plus.webp",
+   "size": [
+    161,
+    161
+   ],
+   "tags": [
+    "add",
+    "math",
+    "number",
+    "op",
+    "plus",
+    "school",
+    "sign"
+   ]
+  },
+  {
+   "id": "op_minus",
+   "category": "icons",
+   "file": "icons/op_minus.webp",
+   "size": [
+    165,
+    165
+   ],
+   "tags": [
+    "math",
+    "minus",
+    "number",
+    "op",
+    "school",
+    "sign",
+    "subtract"
+   ]
+  },
+  {
+   "id": "op_times",
+   "category": "icons",
+   "file": "icons/op_times.webp",
+   "size": [
+    153,
+    153
+   ],
+   "tags": [
+    "math",
+    "multiply",
+    "number",
+    "op",
+    "school",
+    "sign",
+    "times"
+   ]
+  },
+  {
+   "id": "op_divide",
+   "category": "icons",
+   "file": "icons/op_divide.webp",
+   "size": [
+    161,
+    161
+   ],
+   "tags": [
+    "divide",
+    "math",
+    "number",
+    "op",
+    "school",
+    "sign"
+   ]
+  },
+  {
+   "id": "op_equals",
+   "category": "icons",
+   "file": "icons/op_equals.webp",
+   "size": [
+    165,
+    165
+   ],
+   "tags": [
+    "equal",
+    "equals",
+    "math",
+    "number",
+    "op",
+    "school",
+    "sign"
+   ]
+  },
+  {
+   "id": "digit_0",
+   "category": "icons",
+   "file": "icons/digit_0.webp",
+   "size": [
+    201,
+    201
+   ],
+   "tags": [
+    "0",
+    "digit",
+    "math",
+    "number",
+    "school",
+    "zero"
+   ]
+  },
+  {
+   "id": "digit_1",
+   "category": "icons",
+   "file": "icons/digit_1.webp",
+   "size": [
+    204,
+    204
+   ],
+   "tags": [
+    "1",
+    "digit",
+    "math",
+    "number",
+    "one",
+    "school"
+   ]
+  },
+  {
+   "id": "digit_2",
+   "category": "icons",
+   "file": "icons/digit_2.webp",
+   "size": [
+    204,
+    204
+   ],
+   "tags": [
+    "2",
+    "digit",
+    "math",
+    "number",
+    "school",
+    "two"
+   ]
+  },
+  {
+   "id": "digit_3",
+   "category": "icons",
+   "file": "icons/digit_3.webp",
+   "size": [
+    204,
+    204
+   ],
+   "tags": [
+    "3",
+    "digit",
+    "math",
+    "number",
+    "school",
+    "three"
+   ]
+  },
+  {
+   "id": "digit_4",
+   "category": "icons",
+   "file": "icons/digit_4.webp",
+   "size": [
+    199,
+    199
+   ],
+   "tags": [
+    "4",
+    "digit",
+    "four",
+    "math",
+    "number",
+    "school"
+   ]
+  },
+  {
+   "id": "digit_5",
+   "category": "icons",
+   "file": "icons/digit_5.webp",
+   "size": [
+    204,
+    204
+   ],
+   "tags": [
+    "5",
+    "digit",
+    "five",
+    "math",
+    "number",
+    "school"
+   ]
+  },
+  {
+   "id": "digit_6",
+   "category": "icons",
+   "file": "icons/digit_6.webp",
+   "size": [
+    204,
+    204
+   ],
+   "tags": [
+    "6",
+    "digit",
+    "math",
+    "number",
+    "school",
+    "six"
+   ]
+  },
+  {
+   "id": "digit_7",
+   "category": "icons",
+   "file": "icons/digit_7.webp",
+   "size": [
+    204,
+    204
+   ],
+   "tags": [
+    "7",
+    "digit",
+    "math",
+    "number",
+    "school",
+    "seven"
+   ]
+  },
+  {
+   "id": "digit_8",
+   "category": "icons",
+   "file": "icons/digit_8.webp",
+   "size": [
+    204,
+    204
+   ],
+   "tags": [
+    "8",
+    "digit",
+    "eight",
+    "math",
+    "number",
+    "school"
+   ]
+  },
+  {
+   "id": "digit_9",
+   "category": "icons",
+   "file": "icons/digit_9.webp",
+   "size": [
+    204,
+    204
+   ],
+   "tags": [
+    "9",
+    "digit",
+    "math",
+    "nine",
+    "number",
+    "school"
+   ]
+  },
+  {
+   "id": "book_blue",
+   "category": "icons",
+   "file": "icons/book_blue.webp",
+   "size": [
+    243,
+    243
+   ],
+   "tags": [
+    "blue",
+    "book",
+    "course",
+    "lesson",
+    "read",
+    "reading",
+    "story"
+   ]
+  },
+  {
+   "id": "book_green",
+   "category": "icons",
+   "file": "icons/book_green.webp",
+   "size": [
+    243,
+    243
+   ],
+   "tags": [
+    "book",
+    "course",
+    "green",
+    "lesson",
+    "read",
+    "reading",
+    "story"
+   ]
+  },
+  {
+   "id": "book_orange",
+   "category": "icons",
+   "file": "icons/book_orange.webp",
+   "size": [
+    243,
+    243
+   ],
+   "tags": [
+    "book",
+    "course",
+    "lesson",
+    "orange",
+    "read",
+    "reading",
+    "story"
+   ]
+  },
+  {
+   "id": "book_purple",
+   "category": "icons",
+   "file": "icons/book_purple.webp",
+   "size": [
+    243,
+    243
+   ],
+   "tags": [
+    "book",
+    "course",
+    "lesson",
+    "purple",
+    "read",
+    "reading",
+    "story"
+   ]
+  },
+  {
+   "id": "apple_red",
+   "category": "objects",
+   "file": "objects/apple_red.webp",
+   "size": [
+    201,
+    201
+   ],
+   "tags": [
+    "apple",
+    "cook",
+    "cooking",
+    "count",
+    "eat",
+    "food",
+    "fruit",
+    "healthy",
+    "meal",
+    "red"
+   ]
+  },
+  {
+   "id": "apple_green",
+   "category": "objects",
+   "file": "objects/apple_green.webp",
+   "size": [
+    201,
+    201
+   ],
+   "tags": [
+    "apple",
+    "cook",
+    "cooking",
+    "count",
+    "eat",
+    "food",
+    "fruit",
+    "green",
+    "healthy",
+    "meal"
+   ]
+  },
+  {
+   "id": "balloon_blue",
+   "category": "objects",
+   "file": "objects/balloon_blue.webp",
+   "size": [
+    213,
+    213
+   ],
+   "tags": [
+    "balloon",
+    "blue",
+    "party",
+    "pop"
+   ]
+  },
+  {
+   "id": "balloon_pink",
+   "category": "objects",
+   "file": "objects/balloon_pink.webp",
+   "size": [
+    213,
+    213
+   ],
+   "tags": [
+    "balloon",
+    "party",
+    "pink",
+    "pop"
+   ]
+  },
+  {
+   "id": "balloon_red",
+   "category": "objects",
+   "file": "objects/balloon_red.webp",
+   "size": [
+    213,
+    213
+   ],
+   "tags": [
+    "balloon",
+    "party",
+    "pop",
+    "red"
+   ]
+  },
+  {
+   "id": "balloon_yellow",
+   "category": "objects",
+   "file": "objects/balloon_yellow.webp",
+   "size": [
+    213,
+    213
+   ],
+   "tags": [
+    "balloon",
+    "party",
+    "pop",
+    "yellow"
+   ]
+  },
+  {
+   "id": "candy_blue",
+   "category": "objects",
+   "file": "objects/candy_blue.webp",
+   "size": [
+    246,
+    246
+   ],
+   "tags": [
+    "blue",
+    "candy",
+    "cook",
+    "cooking",
+    "count",
+    "eat",
+    "food",
+    "meal",
+    "sweet"
+   ]
+  },
+  {
+   "id": "candy_pink",
+   "category": "objects",
+   "file": "objects/candy_pink.webp",
+   "size": [
+    246,
+    246
+   ],
+   "tags": [
+    "candy",
+    "cook",
+    "cooking",
+    "count",
+    "eat",
+    "food",
+    "meal",
+    "pink",
+    "sweet"
+   ]
+  },
+  {
+   "id": "candy_red",
+   "category": "objects",
+   "file": "objects/candy_red.webp",
+   "size": [
+    246,
+    246
+   ],
+   "tags": [
+    "candy",
+    "cook",
+    "cooking",
+    "count",
+    "eat",
+    "food",
+    "meal",
+    "red",
+    "sweet"
+   ]
+  },
+  {
+   "id": "candy_yellow",
+   "category": "objects",
+   "file": "objects/candy_yellow.webp",
+   "size": [
+    246,
+    246
+   ],
+   "tags": [
+    "candy",
+    "cook",
+    "cooking",
+    "count",
+    "eat",
+    "food",
+    "meal",
+    "sweet",
+    "yellow"
+   ]
+  },
+  {
+   "id": "cube_blue",
+   "category": "objects",
+   "file": "objects/cube_blue.webp",
+   "size": [
+    250,
+    250
+   ],
+   "tags": [
+    "block",
+    "blue",
+    "count",
+    "cube"
+   ]
+  },
+  {
+   "id": "cube_green",
+   "category": "objects",
+   "file": "objects/cube_green.webp",
+   "size": [
+    250,
+    250
+   ],
+   "tags": [
+    "block",
+    "count",
+    "cube",
+    "green"
+   ]
+  },
+  {
+   "id": "cube_orange",
+   "category": "objects",
+   "file": "objects/cube_orange.webp",
+   "size": [
+    250,
+    250
+   ],
+   "tags": [
+    "block",
+    "count",
+    "cube",
+    "orange"
+   ]
+  },
+  {
+   "id": "cube_purple",
+   "category": "objects",
+   "file": "objects/cube_purple.webp",
+   "size": [
+    250,
+    250
+   ],
+   "tags": [
+    "block",
+    "count",
+    "cube",
+    "purple"
+   ]
+  },
+  {
+   "id": "cube_red",
+   "category": "objects",
+   "file": "objects/cube_red.webp",
+   "size": [
+    250,
+    250
+   ],
+   "tags": [
+    "block",
+    "count",
+    "cube",
+    "red"
+   ]
+  },
+  {
+   "id": "cube_yellow",
+   "category": "objects",
+   "file": "objects/cube_yellow.webp",
+   "size": [
+    250,
+    250
+   ],
+   "tags": [
+    "block",
+    "count",
+    "cube",
+    "yellow"
+   ]
+  },
+  {
+   "id": "plate_lilac",
+   "category": "objects",
+   "file": "objects/plate_lilac.webp",
+   "size": [
+    346,
+    346
+   ],
+   "tags": [
+    "dish",
+    "group",
+    "lilac",
+    "plate",
+    "share"
+   ]
+  },
+  {
+   "id": "plate_mint",
+   "category": "objects",
+   "file": "objects/plate_mint.webp",
+   "size": [
+    346,
+    346
+   ],
+   "tags": [
+    "dish",
+    "group",
+    "mint",
+    "plate",
+    "share"
+   ]
+  },
+  {
+   "id": "plate_peach",
+   "category": "objects",
+   "file": "objects/plate_peach.webp",
+   "size": [
+    346,
+    346
+   ],
+   "tags": [
+    "dish",
+    "group",
+    "peach",
+    "plate",
+    "share"
+   ]
+  },
+  {
+   "id": "plate_sky",
+   "category": "objects",
+   "file": "objects/plate_sky.webp",
+   "size": [
+    346,
+    346
+   ],
+   "tags": [
+    "dish",
+    "group",
+    "plate",
+    "share",
+    "sky"
+   ]
+  },
+  {
+   "id": "basket",
+   "category": "objects",
+   "file": "objects/basket.webp",
+   "size": [
+    199,
+    199
+   ],
+   "tags": [
+    "basket",
+    "container",
+    "drop",
+    "wicker",
+    "zone"
+   ]
+  },
+  {
+   "id": "jar",
+   "category": "objects",
+   "file": "objects/jar.webp",
+   "size": [
+    241,
+    241
+   ],
+   "tags": [
+    "collect",
+    "container",
+    "glass",
+    "jar"
+   ]
+  },
+  {
+   "id": "sack",
+   "category": "objects",
+   "file": "objects/sack.webp",
+   "size": [
+    286,
+    286
+   ],
+   "tags": [
+    "bag",
+    "container",
+    "loot",
+    "sack"
+   ]
+  },
+  {
+   "id": "pizza",
+   "category": "objects",
+   "file": "objects/pizza.webp",
+   "size": [
+    341,
+    341
+   ],
+   "tags": [
+    "cook",
+    "cooking",
+    "eat",
+    "food",
+    "fraction",
+    "meal",
+    "pizza",
+    "round"
+   ]
+  },
+  {
+   "id": "cake",
+   "category": "objects",
+   "file": "objects/cake.webp",
+   "size": [
+    326,
+    326
+   ],
+   "tags": [
+    "birthday",
+    "cake",
+    "cook",
+    "cooking",
+    "eat",
+    "food",
+    "fraction",
+    "meal",
+    "round"
+   ]
+  },
+  {
+   "id": "chocolate",
+   "category": "objects",
+   "file": "objects/chocolate.webp",
+   "size": [
+    191,
+    191
+   ],
+   "tags": [
+    "chocolate",
+    "cook",
+    "cooking",
+    "eat",
+    "food",
+    "fraction",
+    "meal",
+    "square"
+   ]
+  },
+  {
+   "id": "watermelon",
+   "category": "objects",
+   "file": "objects/watermelon.webp",
+   "size": [
+    189,
+    189
+   ],
+   "tags": [
+    "cook",
+    "cooking",
+    "eat",
+    "food",
+    "fruit",
+    "healthy",
+    "meal",
+    "watermelon"
+   ]
+  },
+  {
+   "id": "flour_bag",
+   "category": "objects",
+   "file": "objects/flour_bag.webp",
+   "size": [
+    275,
+    275
+   ],
+   "tags": [
+    "bag",
+    "chef",
+    "cook",
+    "cooking",
+    "eat",
+    "flour",
+    "food",
+    "kitchen",
+    "meal",
+    "weight"
+   ]
+  },
+  {
+   "id": "weight",
+   "category": "objects",
+   "file": "objects/weight.webp",
+   "size": [
+    271,
+    271
+   ],
+   "tags": [
+    "kilogram",
+    "measure",
+    "scale",
+    "weight"
+   ]
+  },
+  {
+   "id": "balance_stand",
+   "category": "objects",
+   "file": "objects/balance_stand.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "balance",
+    "part",
+    "scale",
+    "stand"
+   ]
+  },
+  {
+   "id": "balance_beam",
+   "category": "objects",
+   "file": "objects/balance_beam.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "balance",
+    "beam",
+    "part",
+    "scale"
+   ]
+  },
+  {
+   "id": "balance_pan",
+   "category": "objects",
+   "file": "objects/balance_pan.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "balance",
+    "pan",
+    "part",
+    "scale"
+   ]
+  },
+  {
+   "id": "clock_blank",
+   "category": "objects",
+   "file": "objects/clock_blank.webp",
+   "size": [
+    299,
+    299
+   ],
+   "tags": [
+    "alarm",
+    "blank",
+    "clock",
+    "dial",
+    "time"
+   ]
+  },
+  {
+   "id": "token_bronze",
+   "category": "objects",
+   "file": "objects/token_bronze.webp",
+   "size": [
+    279,
+    279
+   ],
+   "tags": [
+    "blank",
+    "bronze",
+    "money",
+    "token"
+   ]
+  },
+  {
+   "id": "token_silver",
+   "category": "objects",
+   "file": "objects/token_silver.webp",
+   "size": [
+    279,
+    279
+   ],
+   "tags": [
+    "blank",
+    "money",
+    "silver",
+    "token"
+   ]
+  },
+  {
+   "id": "token_gold",
+   "category": "objects",
+   "file": "objects/token_gold.webp",
+   "size": [
+    279,
+    279
+   ],
+   "tags": [
+    "blank",
+    "gold",
+    "money",
+    "token"
+   ]
+  },
+  {
+   "id": "pencil",
+   "category": "objects",
+   "file": "objects/pencil.webp",
+   "size": [
+    294,
+    294
+   ],
+   "tags": [
+    "draw",
+    "pencil",
+    "tool",
+    "write"
+   ]
+  },
+  {
+   "id": "pin_blue",
+   "category": "objects",
+   "file": "objects/pin_blue.webp",
+   "size": [
+    257,
+    257
+   ],
+   "tags": [
+    "blue",
+    "location",
+    "map",
+    "marker",
+    "pin"
+   ]
+  },
+  {
+   "id": "pin_orange",
+   "category": "objects",
+   "file": "objects/pin_orange.webp",
+   "size": [
+    257,
+    257
+   ],
+   "tags": [
+    "location",
+    "map",
+    "marker",
+    "orange",
+    "pin"
+   ]
+  },
+  {
+   "id": "pedestal",
+   "category": "objects",
+   "file": "objects/pedestal.webp",
+   "size": [
+    182,
+    182
+   ],
+   "tags": [
+    "pedestal",
+    "platform",
+    "podium",
+    "stand"
+   ]
+  },
+  {
+   "id": "peg",
+   "category": "objects",
+   "file": "objects/peg.webp",
+   "size": [
+    142,
+    142
+   ],
+   "tags": [
+    "board",
+    "button",
+    "dot",
+    "peg"
+   ]
+  },
+  {
+   "id": "house",
+   "category": "objects",
+   "file": "objects/house.webp",
+   "size": [
+    339,
+    339
+   ],
+   "tags": [
+    "building",
+    "home",
+    "house",
+    "level",
+    "scene",
+    "theme",
+    "world"
+   ]
+  },
+  {
+   "id": "shape_circle",
+   "category": "objects",
+   "file": "objects/shape_circle.webp",
+   "size": [
+    279,
+    279
+   ],
+   "tags": [
+    "circle",
+    "geometry",
+    "shape"
+   ]
+  },
+  {
+   "id": "shape_hexagon",
+   "category": "objects",
+   "file": "objects/shape_hexagon.webp",
+   "size": [
+    261,
+    261
+   ],
+   "tags": [
+    "geometry",
+    "hexagon",
+    "shape"
+   ]
+  },
+  {
+   "id": "shape_octagon",
+   "category": "objects",
+   "file": "objects/shape_octagon.webp",
+   "size": [
+    279,
+    279
+   ],
+   "tags": [
+    "geometry",
+    "octagon",
+    "shape"
+   ]
+  },
+  {
+   "id": "shape_parallelogram",
+   "category": "objects",
+   "file": "objects/shape_parallelogram.webp",
+   "size": [
+    257,
+    257
+   ],
+   "tags": [
+    "geometry",
+    "parallelogram",
+    "shape"
+   ]
+  },
+  {
+   "id": "shape_pentagon",
+   "category": "objects",
+   "file": "objects/shape_pentagon.webp",
+   "size": [
+    276,
+    276
+   ],
+   "tags": [
+    "geometry",
+    "pentagon",
+    "shape"
+   ]
+  },
+  {
+   "id": "shape_rectangle",
+   "category": "objects",
+   "file": "objects/shape_rectangle.webp",
+   "size": [
+    257,
+    257
+   ],
+   "tags": [
+    "geometry",
+    "rectangle",
+    "shape"
+   ]
+  },
+  {
+   "id": "shape_rhombus",
+   "category": "objects",
+   "file": "objects/shape_rhombus.webp",
+   "size": [
+    277,
+    277
+   ],
+   "tags": [
+    "geometry",
+    "rhombus",
+    "shape"
+   ]
+  },
+  {
+   "id": "shape_square",
+   "category": "objects",
+   "file": "objects/shape_square.webp",
+   "size": [
+    279,
+    279
+   ],
+   "tags": [
+    "geometry",
+    "shape",
+    "square"
+   ]
+  },
+  {
+   "id": "shape_star",
+   "category": "objects",
+   "file": "objects/shape_star.webp",
+   "size": [
+    276,
+    276
+   ],
+   "tags": [
+    "geometry",
+    "shape",
+    "star"
+   ]
+  },
+  {
+   "id": "shape_trapezoid",
+   "category": "objects",
+   "file": "objects/shape_trapezoid.webp",
+   "size": [
+    257,
+    257
+   ],
+   "tags": [
+    "geometry",
+    "shape",
+    "trapezoid"
+   ]
+  },
+  {
+   "id": "shape_triangle",
+   "category": "objects",
+   "file": "objects/shape_triangle.webp",
+   "size": [
+    263,
+    263
+   ],
+   "tags": [
+    "geometry",
+    "shape",
+    "triangle"
+   ]
+  },
+  {
+   "id": "rocket",
+   "category": "objects",
+   "file": "objects/rocket.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "astronaut",
+    "launch",
+    "rocket",
+    "ship",
+    "space"
+   ]
+  },
+  {
+   "id": "bolt",
+   "category": "objects",
+   "file": "objects/bolt.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "bolt",
+    "boost",
+    "energy",
+    "fast",
+    "lightning",
+    "power"
+   ]
+  },
+  {
+   "id": "mushroom",
+   "category": "objects",
+   "file": "objects/mushroom.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "forest",
+    "mushroom",
+    "nature"
+   ]
+  },
+  {
+   "id": "carrot",
+   "category": "objects",
+   "file": "objects/carrot.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "carrot",
+    "chef",
+    "cook",
+    "cooking",
+    "eat",
+    "food",
+    "kitchen",
+    "meal",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "tomato",
+   "category": "objects",
+   "file": "objects/tomato.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "chef",
+    "cook",
+    "cooking",
+    "eat",
+    "food",
+    "kitchen",
+    "meal",
+    "tomato",
+    "vegetable"
+   ]
+  },
+  {
+   "id": "tomato_soup",
+   "category": "objects",
+   "file": "objects/tomato_soup.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "bowl",
+    "chef",
+    "cook",
+    "cooking",
+    "dish",
+    "eat",
+    "food",
+    "kitchen",
+    "meal",
+    "soup",
+    "tomato"
+   ]
+  },
+  {
+   "id": "cupcake",
+   "category": "objects",
+   "file": "objects/cupcake.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "birthday",
+    "cook",
+    "cooking",
+    "cupcake",
+    "dessert",
+    "eat",
+    "food",
+    "meal",
+    "sweet"
+   ]
+  },
+  {
+   "id": "pine",
+   "category": "objects",
+   "file": "objects/pine.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "forest",
+    "nature",
+    "pine",
+    "tree"
+   ]
+  },
+  {
+   "id": "chef_hat",
+   "category": "objects",
+   "file": "objects/chef_hat.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "bake",
+    "chef",
+    "cook",
+    "cooking",
+    "eat",
+    "food",
+    "hat",
+    "kitchen",
+    "meal",
+    "restaurant",
+    "tab"
+   ]
+  },
+  {
+   "id": "speaker",
+   "category": "objects",
+   "file": "objects/speaker.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "audio",
+    "listen",
+    "sound",
+    "speaker",
+    "volume",
+    "white"
+   ]
+  },
+  {
+   "id": "letter_a",
+   "category": "letters",
+   "file": "letters/letter_a.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "a",
+    "abc",
+    "alphabet",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_b",
+   "category": "letters",
+   "file": "letters/letter_b.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "b",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_c",
+   "category": "letters",
+   "file": "letters/letter_c.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "c",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_d",
+   "category": "letters",
+   "file": "letters/letter_d.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "d",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_e",
+   "category": "letters",
+   "file": "letters/letter_e.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "e",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_f",
+   "category": "letters",
+   "file": "letters/letter_f.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "f",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_g",
+   "category": "letters",
+   "file": "letters/letter_g.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "g",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_h",
+   "category": "letters",
+   "file": "letters/letter_h.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "h",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_i",
+   "category": "letters",
+   "file": "letters/letter_i.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "i",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_j",
+   "category": "letters",
+   "file": "letters/letter_j.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "j",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_k",
+   "category": "letters",
+   "file": "letters/letter_k.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "k",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_l",
+   "category": "letters",
+   "file": "letters/letter_l.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "l",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_m",
+   "category": "letters",
+   "file": "letters/letter_m.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "m",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_n",
+   "category": "letters",
+   "file": "letters/letter_n.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "n",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_o",
+   "category": "letters",
+   "file": "letters/letter_o.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "o",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_p",
+   "category": "letters",
+   "file": "letters/letter_p.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "p",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_q",
+   "category": "letters",
+   "file": "letters/letter_q.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "q",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_r",
+   "category": "letters",
+   "file": "letters/letter_r.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "r",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_s",
+   "category": "letters",
+   "file": "letters/letter_s.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "read",
+    "reading",
+    "s",
+    "spelling",
+    "story",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_t",
+   "category": "letters",
+   "file": "letters/letter_t.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "t",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_u",
+   "category": "letters",
+   "file": "letters/letter_u.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "u",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_v",
+   "category": "letters",
+   "file": "letters/letter_v.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "v",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_w",
+   "category": "letters",
+   "file": "letters/letter_w.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "w",
+    "word"
+   ]
+  },
+  {
+   "id": "letter_x",
+   "category": "letters",
+   "file": "letters/letter_x.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word",
+    "x"
+   ]
+  },
+  {
+   "id": "letter_y",
+   "category": "letters",
+   "file": "letters/letter_y.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word",
+    "y"
+   ]
+  },
+  {
+   "id": "letter_z",
+   "category": "letters",
+   "file": "letters/letter_z.webp",
+   "size": [
+    256,
+    256
+   ],
+   "tags": [
+    "abc",
+    "alphabet",
+    "letter",
+    "read",
+    "reading",
+    "spelling",
+    "story",
+    "word",
+    "z"
+   ]
+  },
+  {
+   "id": "armchair",
+   "category": "furniture",
+   "file": "furniture/armchair.webp",
+   "size": [
+    318,
+    318
+   ],
+   "tags": [
+    "armchair",
+    "seat"
+   ]
+  },
+  {
+   "id": "sofa",
+   "category": "furniture",
+   "file": "furniture/sofa.webp",
+   "size": [
+    320,
+    320
+   ],
+   "tags": [
+    "couch",
+    "seat",
+    "sofa"
+   ]
+  },
+  {
+   "id": "bed",
+   "category": "furniture",
+   "file": "furniture/bed.webp",
+   "size": [
+    331,
+    331
+   ],
+   "tags": [
+    "bed",
+    "bedroom",
+    "sleep"
+   ]
+  },
+  {
+   "id": "bookshelf",
+   "category": "furniture",
+   "file": "furniture/bookshelf.webp",
+   "size": [
+    333,
+    333
+   ],
+   "tags": [
+    "books",
+    "bookshelf",
+    "library"
+   ]
+  },
+  {
+   "id": "chair",
+   "category": "furniture",
+   "file": "furniture/chair.webp",
+   "size": [
+    330,
+    330
+   ],
+   "tags": [
+    "chair",
+    "seat"
+   ]
+  },
+  {
+   "id": "desk",
+   "category": "furniture",
+   "file": "furniture/desk.webp",
+   "size": [
+    333,
+    333
+   ],
+   "tags": [
+    "computer",
+    "desk",
+    "work"
+   ]
+  },
+  {
+   "id": "table",
+   "category": "furniture",
+   "file": "furniture/table.webp",
+   "size": [
+    249,
+    249
+   ],
+   "tags": [
+    "dining",
+    "table"
+   ]
+  },
+  {
+   "id": "lamp",
+   "category": "furniture",
+   "file": "furniture/lamp.webp",
+   "size": [
+    310,
+    310
+   ],
+   "tags": [
+    "lamp",
+    "light"
+   ]
+  },
+  {
+   "id": "plant",
+   "category": "furniture",
+   "file": "furniture/plant.webp",
+   "size": [
+    303,
+    303
+   ],
+   "tags": [
+    "cactus",
+    "plant",
+    "pot"
+   ]
+  },
+  {
+   "id": "rug",
+   "category": "furniture",
+   "file": "furniture/rug.webp",
+   "size": [
+    240,
+    240
+   ],
+   "tags": [
+    "carpet",
+    "floor",
+    "rug"
+   ]
+  },
+  {
+   "id": "tv",
+   "category": "furniture",
+   "file": "furniture/tv.webp",
+   "size": [
+    328,
+    328
+   ],
+   "tags": [
+    "screen",
+    "tv"
+   ]
+  },
+  {
+   "id": "fridge",
+   "category": "furniture",
+   "file": "furniture/fridge.webp",
+   "size": [
+    320,
+    320
+   ],
+   "tags": [
+    "chef",
+    "cook",
+    "cooking",
+    "fridge",
+    "kitchen"
+   ]
+  },
+  {
+   "id": "sink",
+   "category": "furniture",
+   "file": "furniture/sink.webp",
+   "size": [
+    331,
+    331
+   ],
+   "tags": [
+    "chef",
+    "cook",
+    "cooking",
+    "kitchen",
+    "sink"
+   ]
+  },
+  {
+   "id": "stove",
+   "category": "furniture",
+   "file": "furniture/stove.webp",
+   "size": [
+    325,
+    325
+   ],
+   "tags": [
+    "chef",
+    "cook",
+    "cooking",
+    "kitchen",
+    "oven",
+    "stove"
+   ]
+  },
+  {
+   "id": "toybox",
+   "category": "furniture",
+   "file": "furniture/toybox.webp",
+   "size": [
+    321,
+    321
+   ],
+   "tags": [
+    "blocks",
+    "toybox",
+    "toys"
+   ]
+  },
+  {
+   "id": "telescope",
+   "category": "furniture",
+   "file": "furniture/telescope.webp",
+   "size": [
+    322,
+    322
+   ],
+   "tags": [
+    "observe",
+    "space",
+    "telescope"
+   ]
+  },
+  {
+   "id": "beaker",
+   "category": "furniture",
+   "file": "furniture/beaker.webp",
+   "size": [
+    325,
+    325
+   ],
+   "tags": [
+    "beaker",
+    "chemistry",
+    "lab",
+    "science"
+   ]
+  },
+  {
+   "id": "solar_panel",
+   "category": "furniture",
+   "file": "furniture/solar_panel.webp",
+   "size": [
+    319,
+    319
+   ],
+   "tags": [
+    "energy",
+    "panel",
+    "science",
+    "solar"
+   ]
+  },
+  {
+   "id": "magnifier",
+   "category": "furniture",
+   "file": "furniture/magnifier.webp",
+   "size": [
+    299,
+    299
+   ],
+   "tags": [
+    "magnifier",
+    "mirror",
+    "stand"
+   ]
+  },
+  {
+   "id": "treasure",
+   "category": "furniture",
+   "file": "furniture/treasure.webp",
+   "size": [
+    301,
+    301
+   ],
+   "tags": [
+    "chest",
+    "complete",
+    "finish",
+    "gold",
+    "pirate",
+    "reward",
+    "success",
+    "treasure",
+    "victory"
+   ]
+  },
+  {
+   "id": "node_primary",
+   "category": "map",
+   "file": "map/node_primary.webp",
+   "size": [
+    223,
+    223
+   ],
+   "tags": [
+    "button",
+    "level",
+    "node",
+    "path",
+    "primary"
+   ]
+  },
+  {
+   "id": "node_success",
+   "category": "map",
+   "file": "map/node_success.webp",
+   "size": [
+    223,
+    223
+   ],
+   "tags": [
+    "button",
+    "level",
+    "node",
+    "path",
+    "success"
+   ]
+  },
+  {
+   "id": "node_accent",
+   "category": "map",
+   "file": "map/node_accent.webp",
+   "size": [
+    223,
+    223
+   ],
+   "tags": [
+    "accent",
+    "button",
+    "level",
+    "node",
+    "path"
+   ]
+  },
+  {
+   "id": "node_danger",
+   "category": "map",
+   "file": "map/node_danger.webp",
+   "size": [
+    223,
+    223
+   ],
+   "tags": [
+    "button",
+    "danger",
+    "level",
+    "node",
+    "path"
+   ]
+  },
+  {
+   "id": "node_purple",
+   "category": "map",
+   "file": "map/node_purple.webp",
+   "size": [
+    223,
+    223
+   ],
+   "tags": [
+    "button",
+    "level",
+    "node",
+    "path",
+    "purple"
+   ]
+  },
+  {
+   "id": "node_current",
+   "category": "map",
+   "file": "map/node_current.webp",
+   "size": [
+    223,
+    223
+   ],
+   "tags": [
+    "button",
+    "current",
+    "level",
+    "node",
+    "path"
+   ]
+  },
+  {
+   "id": "node_locked",
+   "category": "map",
+   "file": "map/node_locked.webp",
+   "size": [
+    223,
+    223
+   ],
+   "tags": [
+    "button",
+    "level",
+    "locked",
+    "node",
+    "path"
+   ]
+  },
+  {
+   "id": "scene_market",
+   "category": "scenes",
+   "file": "scenes/scene_market.webp",
+   "size": [
+    1040,
+    967
+   ],
+   "tags": [
+    "background",
+    "market",
+    "scene",
+    "shop",
+    "stall"
+   ]
+  },
+  {
+   "id": "scene_clock",
+   "category": "scenes",
+   "file": "scenes/scene_clock.webp",
+   "size": [
+    1040,
+    957
+   ],
+   "tags": [
+    "background",
+    "clock",
+    "desk",
+    "scene",
+    "shelf"
+   ]
+  },
+  {
+   "id": "scene_pizza",
+   "category": "scenes",
+   "file": "scenes/scene_pizza.webp",
+   "size": [
+    1040,
+    1040
+   ],
+   "tags": [
+    "background",
+    "picnic",
+    "pizza",
+    "scene",
+    "tablecloth"
+   ]
+  },
+  {
+   "id": "scene_craft",
+   "category": "scenes",
+   "file": "scenes/scene_craft.webp",
+   "size": [
+    1040,
+    1040
+   ],
+   "tags": [
+    "background",
+    "board",
+    "craft",
+    "cutting",
+    "mat",
+    "scene"
+   ]
+  },
+  {
+   "id": "scene_desk",
+   "category": "scenes",
+   "file": "scenes/scene_desk.webp",
+   "size": [
+    1040,
+    468
+   ],
+   "tags": [
+    "background",
+    "desk",
+    "grid",
+    "paper",
+    "scene"
+   ]
+  },
+  {
+   "id": "world_space",
+   "category": "scenes",
+   "file": "scenes/world_space.webp",
+   "size": [
+    480,
+    480
+   ],
+   "tags": [
+    "astronaut",
+    "background",
+    "level",
+    "planet",
+    "rocket",
+    "scene",
+    "space",
+    "theme",
+    "world"
+   ]
+  },
+  {
+   "id": "world_garden",
+   "category": "scenes",
+   "file": "scenes/world_garden.webp",
+   "size": [
+    480,
+    480
+   ],
+   "tags": [
+    "background",
+    "garden",
+    "hills",
+    "level",
+    "nature",
+    "scene",
+    "theme",
+    "world"
+   ]
+  },
+  {
+   "id": "world_underwater",
+   "category": "scenes",
+   "file": "scenes/world_underwater.webp",
+   "size": [
+    480,
+    480
+   ],
+   "tags": [
+    "background",
+    "fish",
+    "level",
+    "scene",
+    "sea",
+    "theme",
+    "underwater",
+    "world"
+   ]
+  },
+  {
+   "id": "world_planet",
+   "category": "scenes",
+   "file": "scenes/world_planet.webp",
+   "size": [
+    480,
+    480
+   ],
+   "tags": [
+    "background",
+    "level",
+    "mars",
+    "planet",
+    "scene",
+    "theme",
+    "world"
+   ]
+  },
+  {
+   "id": "world_forest",
+   "category": "scenes",
+   "file": "scenes/world_forest.webp",
+   "size": [
+    1040,
+    1040
+   ],
+   "tags": [
+    "background",
+    "forest",
+    "level",
+    "moon",
+    "nature",
+    "night",
+    "scene",
+    "theme",
+    "trees",
+    "world"
+   ]
+  }
+ ]
+}
