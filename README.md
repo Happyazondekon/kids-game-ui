@@ -6,7 +6,7 @@ An agent skill that designs children's games and learning apps in a polished 3D 
 
 Made by [HeyHappy Studio](https://www.heyhappystudio.com) in Cotonou, Benin, while redesigning [MathsCool](https://play.google.com/store/apps/details?id=com.heyhappy.mathscool), our maths app for children.
 
-**[Browse the library](https://happyazondekon.github.io/kids-game-ui/)**
+**[Browse the library](https://www.heyhappystudio.com/kids-game-ui)**
 
 ## Install
 
