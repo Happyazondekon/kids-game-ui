@@ -24,7 +24,7 @@ Same materials, same light, same camera, so the new sprite sits next to the othe
    pip install bpy pillow
    python3 <skill>/blender/render_asset.py recipes/teapot.py --out ./assets
    ```
-   Add `--samples 16` for quick drafts, `--size 800` for a hero. A render takes 5 to 15 seconds on a laptop CPU.
+   Add `--samples 16` for quick drafts, `--size 800` for a hero. A render takes 5 to 15 seconds on a 2-core CPU.
 
 What makes it look right: 3 colours at most, chunky proportions, every edge rounded, one detail that identifies the object at 48 px. If it needs a label to be recognised, simplify it.
 

@@ -28,7 +28,7 @@ Then ask:
 | | |
 |---|---|
 | `assets/` | 177 sprites and scenes: rewards, digits, A to Z, fruit, shapes, furniture, map buttons, worlds |
-| `blender/` | Materials, lights, camera and 15 recipes. A new matching sprite takes 5 to 15 seconds on a laptop CPU |
+| `blender/` | Materials, lights, camera and 15 recipes. A new matching sprite takes 5 to 15 seconds on a 2-core CPU |
 | `css/bubble.css`, `flutter/` | Buttons that sink, cards, pills, progress bars, navigation. No images needed |
 | `templates/` | Home, quiz, level map, shop, reward |
 | `scripts/find.py` | Search the library by idea and copy what you need |
